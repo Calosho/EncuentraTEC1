@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EncuentraTEC - Product Backlog</title>
+    <style>
+        body { font-family: Arial, sans-serif; margin: 0; background-color: #f4f4f9; }
+        header { background-color: #003366; color: white; padding: 15px 20px; display: flex; justify-content: space-between; }
+        header a { color: white; text-decoration: none; margin-left: 15px; font-weight: bold; }
+        .contenedor { max-width: 800px; margin: 40px auto; background: white; padding: 30px; border-radius: 8px; box-shadow: 0 4px 8px rgba(0,0,0,0.1); }
+        h1 { color: #003366; border-bottom: 2px solid #003366; padding-bottom: 10px; }
+        ul { list-style-type: none; padding: 0; }
+        li { background: #e6f2ff; margin: 10px 0; padding: 15px; border-left: 5px solid #007bff; border-radius: 4px; }
+        .prioridad-alta { border-color: #d9534f; }
+        .prioridad-media { border-color: #f0ad4e; }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h2>EncuentraTEC</h2>
+        <nav>
+            <a href="index.html">Inicio</a>
+            <a href="backlog.html">Backlog</a>
+            <a href="sprint.html">Sprint (Kanban)</a>
+        </nav>
+    </header>
+
+    <div class="contenedor">
+        <h1>Product Backlog (Lista de Tareas)</h1>
+        <p>Listado de todos los requerimientos para construir la aplicación web.</p>
+        
+        <ul>
+            <li class="prioridad-alta">
+                <strong>HU-01: Página Principal (Index)</strong><br>
+                Como usuario, quiero ver una pantalla principal con los objetos encontrados más recientes para saber si mi objeto está ahí.
+            </li>
+            <li class="prioridad-alta">
+                <strong>HU-02: Botón de Reclamo (JavaScript)</strong><br>
+                Como estudiante, quiero un botón que diga "Es mío" que me indique las instrucciones exactas para recoger mi objeto.
+            </li>
+            <li class="prioridad-media">
+                <strong>HU-03: Formulario de Reporte</strong><br>
+                Como usuario, quiero llenar un formulario con foto y detalles cuando encuentre un objeto perdido.
+            </li>
+            <li class="prioridad-media">
+                <strong>HU-04: Filtros de Búsqueda</strong><br>
+                Como usuario, quiero filtrar los objetos por categoría (Electrónica, Ropa, Útiles) para encontrar mis cosas más rápido.
+            </li>
+        </ul>
+    </div>
+
+</body>
+</html>

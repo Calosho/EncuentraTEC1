@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EncuentraTEC - Tablero Sprint</title>
+    <style>
+        body { font-family: Arial, sans-serif; margin: 0; background-color: #f4f4f9; }
+        header { background-color: #003366; color: white; padding: 15px 20px; display: flex; justify-content: space-between; }
+        header a { color: white; text-decoration: none; margin-left: 15px; font-weight: bold; }
+        .contenedor { max-width: 1000px; margin: 20px auto; padding: 20px; }
+        .kanban { display: flex; justify-content: space-between; gap: 20px; margin-top: 20px; }
+        .columna { background: #e2e4e6; width: 32%; border-radius: 5px; padding: 10px; min-height: 400px; }
+        .columna h3 { text-align: center; color: #333; }
+        .tarea { background: white; margin: 10px 0; padding: 15px; border-radius: 5px; box-shadow: 0 2px 4px rgba(0,0,0,0.1); font-size: 14px; }
+        .etiqueta { display: inline-block; padding: 3px 8px; border-radius: 12px; color: white; font-size: 12px; margin-bottom: 5px; }
+        .et-html { background-color: #e34f26; }
+        .et-css { background-color: #1572b6; }
+        .et-js { background-color: #f7df1e; color: #333; }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h2>EncuentraTEC</h2>
+        <nav>
+            <a href="index.html">Inicio</a>
+            <a href="backlog.html">Backlog</a>
+            <a href="sprint.html">Sprint (Kanban)</a>
+        </nav>
+    </header>
+
+    <div class="contenedor">
+        <h1>Sprint 1: Estructura y Diseño Base</h1>
+        <p>Tablero Kanban para organizar el trabajo de la semana.</p>
+
+        <div class="kanban">
+            <div class="columna">
+                <h3>Pendiente (To Do)</h3>
+                <div class="tarea">
+                    <span class="etiqueta et-html">HTML</span>
+                    Crear estructura del formulario de reporte de objetos.
+                </div>
+                <div class="tarea">
+                    <span class="etiqueta et-js">JavaScript</span>
+                    Programar función para filtrar objetos por categorías.
+                </div>
+            </div>
+
+            <div class="columna">
+                <h3>En Progreso (Doing)</h3>
+                <div class="tarea">
+                    <span class="etiqueta et-css">CSS</span>
+                    Aplicar estilos a las tarjetas de la galería de objetos.
+                </div>
+            </div>
+
+            <div class="columna">
+                <h3>Terminado (Done)</h3>
+                <div class="tarea">
+                    <span class="etiqueta et-html">HTML</span>
+                    Crear barra de navegación y encabezado.
+                </div>
+                <div class="tarea">
+                    <span class="etiqueta et-js">JavaScript</span>
+                    Programar alerta interactiva en el botón "Es mío".
+                </div>
+            </div>
+        </div>
+    </div>
+
+</body>
+</html>
